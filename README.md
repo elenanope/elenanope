@@ -1,8 +1,19 @@
-## Hi there 👋
+## 🌱 artist and creative developer
+creating interactive experiences
 
+this *README* is a work in progress, so hang around!
+
+---
+📫 contact me!
+<li><a href="https://elenanope.itch.io/" target="_blank">itch.io</a></li>
+<li><a href="https://ko-fi.com/elenanope" target="_blank">kofi</a></li>
+<li><a href="https://www.instagram.com/elenanope/" target="_blank">instagram</a></li>
+
+---
+<p> everything i make is using my own braincells and information kind people share on the internet :) </p>
+
+> 😄 **Fun fact:** i started learning web development 3 months ago!
 <!--
-**elenanope/elenanope** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -11,6 +22,5 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 😄 Fun fact: ...
 -->
