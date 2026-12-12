@@ -3,8 +3,10 @@ creating interactive experiences
 
 this *README* is a work in progress, so hang around!
 
+-> if you want to see another WIP check out my <a href="https://elenanope.github.io">website</a>
+
 ---
-📫 contact me!
+📫 find or contact me at:
 <li><a href="https://elenanope.itch.io/" target="_blank">itch.io</a></li>
 <li><a href="https://ko-fi.com/elenanope" target="_blank">kofi</a></li>
 <li><a href="https://www.instagram.com/elenanope/" target="_blank">instagram</a></li>
